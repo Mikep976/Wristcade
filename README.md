@@ -24,4 +24,4 @@ Tap, drag and swipe. Drag around the ring to find a game, or tap an icon to brin
 
 Vibration and sound are off unless you turn them on in Settings, the gear at the bottom of the ring.
 
-Version 1.2.0: round game picker with big icons, and swipes no longer get taken over by the system. Fonts: Lilita One and Nunito, SIL Open Font License (see `licenses`).
+Version 1.2.1: pictures are no longer cropped, and enemies in Space Defender stay in view. Fonts: Lilita One and Nunito, SIL Open Font License (see `licenses`).

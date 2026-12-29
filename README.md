@@ -12,7 +12,7 @@
 |---|---|
 | <img src="wristcade-active2-qr.png" width="300" alt="Install code for Active 2 Round"> | <img src="wristcade-balance2-qr.png" width="300" alt="Install code for Balance 2"> |
 
-Scan it from the phone the watch is paired to. If you're reading this on that phone, save the picture and open it from the scanner instead.
+Scan it from the phone the watch is paired to. If you're reading this on that phone, save the picture and open it from the scanner instead. To update, scan the same code again.
 
 ## The games
 
@@ -20,6 +20,8 @@ Tic Tac Toe, Pong, Memory Pairs, Ground Defense, Whack a Bug, Sliding Blocks, Sp
 
 ## Controls
 
-Tap, drag and swipe. Slide a finger around the edge to flick through games and levels. The top button pauses and the lower button is the action. A digital crown works too, on watches that have one.
+Tap, drag and swipe. Flick the list to find a game. The top button pauses and the lower button is the action. A digital crown works too, on watches that have one.
 
-Version 1.0.0. Fonts: Lilita One and Nunito, SIL Open Font License (see `licenses`).
+Vibration and sound are off unless you turn them on in Settings, the first row of the list.
+
+Version 1.1.0: much bigger list, menus and game pieces. Fonts: Lilita One and Nunito, SIL Open Font License (see `licenses`).

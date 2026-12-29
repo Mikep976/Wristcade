@@ -20,8 +20,8 @@ Tic Tac Toe, Pong, Memory Pairs, Ground Defense, Whack a Bug, Sliding Blocks, Sp
 
 ## Controls
 
-Tap, drag and swipe. Flick the list to find a game. The top button pauses and the lower button is the action. A digital crown works too, on watches that have one.
+Tap, drag and swipe. Drag around the ring to find a game, or tap an icon to bring it to the top. The top button pauses and the lower button is the action. A digital crown works too, on watches that have one.
 
-Vibration and sound are off unless you turn them on in Settings, the first row of the list.
+Vibration and sound are off unless you turn them on in Settings, the gear at the bottom of the ring.
 
-Version 1.1.0: much bigger list, menus and game pieces. Fonts: Lilita One and Nunito, SIL Open Font License (see `licenses`).
+Version 1.2.0: round game picker with big icons, and swipes no longer get taken over by the system. Fonts: Lilita One and Nunito, SIL Open Font License (see `licenses`).
